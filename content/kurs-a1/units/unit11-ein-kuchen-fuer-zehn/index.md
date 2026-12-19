@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Geburtstagstorte“ auf dem Lernblatt an. Falls du ohn
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-É o aniversário da Paz na sexta-feira. Temos uma pequena festa em casa às cinco horas. Vão vir dez pessoas. Há um bolo de limão. Gostas de limão? Também temos bananas. Por favor, traz uma caneca.
+É o aniversário da Paz na sexta-feira. Temos uma pequena festa em casa às cinco horas. Vêm dez pessoas. Há um bolo de limão. Gostas de limão? Também temos bananas. Por favor, traz uma caneca.
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-É o 〔 … 〕 da Paz na sexta-feira. Temos uma pequena festa em casa às cinco horas. Vão vir dez pessoas. Há um bolo de limão. Gostas de limão? Também temos bananas. Por favor, traz uma caneca.
+É o 〔 … 〕 da Paz na sexta-feira. Temos uma pequena festa em casa às cinco horas. Vêm dez pessoas. Há um bolo de limão. Gostas de limão? Também temos bananas. Por favor, traz uma caneca.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

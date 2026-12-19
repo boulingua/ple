@@ -37,7 +37,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Olá, Mel. Há três copos na prateleira. O teu chá está na caixa azul sobre a mesa. A porta pequena junto ao frigorífico vai para o jardim.
+Olá, Mel. Há três chávenas na prateleira. O teu chá está na caixa azul sobre a mesa. A porta pequena junto ao frigorífico vai para o jardim.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -77,7 +77,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-Olá, Mel. Há três copos na prateleira. O teu chá está na caixa azul sobre a mesa. A porta pequena junto ao frigorífico vai para o jardim.
+Olá, Mel. Há três chávenas na prateleira. O teu chá está na caixa azul sobre a mesa. A porta pequena junto ao frigorífico vai para o jardim.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.

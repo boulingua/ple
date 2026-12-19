@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Sandwich und Saft“ auf dem Lernblatt an. Falls du oh
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-No balcão, peço um sanduíche de queijo e uma maçã. A minha amiga Flo quer um ovo e um sumo. Temos duas bandejas. Os sanduíches estão quentes hoje. Posso ter também um pouco de água, por favor?
+Ao balcão, peço uma sandes de queijo e uma maçã. A minha amiga Flo quer um ovo e um sumo. Temos dois tabuleiros. Hoje as sandes estão quentes. Pode dar-me também um pouco de água, por favor?
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -75,7 +75,7 @@ Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden 
 **Aus dem Text**
 
 {{< tl block >}}
-No · amiga · sanduíches · favor
+Ao · amiga · as · favor
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-No balcão, peço um sanduíche de queijo e uma maçã. A minha amiga Flo quer um ovo e um sumo. Temos duas bandejas. Os 〔 … 〕 estão quentes hoje. Posso ter também um pouco de água, por favor?
+Ao balcão, peço uma sandes de queijo e uma maçã. A minha 〔 … 〕 Flo quer um ovo e um sumo. Temos dois tabuleiros. Hoje as sandes estão quentes. Pode dar-me também um pouco de água, por favor?
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
@@ -136,7 +136,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-sanduíches
+amiga
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.

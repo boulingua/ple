@@ -6380,7 +6380,7 @@
       ],
       "target": [
         "Olá, sou o Kit. Sou novo aqui. O meu crachá é verde. Este é o Sami. Ele está no clube de arte. O crachá dele é amarelo. Estamos na mesa seis. Vem sentar-te connosco!",
-        "Olá! Sou a Ola. Este é o Ben. Estamos no clube de leitura. O meu cartão é vermelho. O Ben tem um cartão azul. Os nossos lugares estão perto da porta, na fila cinco."
+        "Olá! Sou a Ola. Este é o Ben. Estamos no clube de leitura. O meu cartão é vermelho. O Ben tem um cartão azul. Os nossos lugares estão perto da porta, na quinta fila."
       ],
       "title": "Das grüne Abzeichen",
       "question": "Wer ist im Kunstclub? Wo kannst du dich mit Kit hinsetzen?",
@@ -6431,8 +6431,8 @@
         "Hello, Mel. There are three cups on the shelf. Your tea is in the blue box on the table. The little door by the fridge goes to the garden."
       ],
       "target": [
-        "Bem-vindo, Jo! Há uma cama junto à janela. Há duas lamparinas na secretária. A tua chave está no copo verde. Os meus livros estão na cadeira. Põe a tua mala debaixo da cama.",
-        "Olá, Mel. Há três copos na prateleira. O teu chá está na caixa azul sobre a mesa. A porta pequena junto ao frigorífico vai para o jardim."
+        "Bem-vindo, Jo! Há uma cama junto à janela. Há dois candeeiros na secretária. A tua chave está na chávena verde. Os meus livros estão na cadeira. Põe a tua mala debaixo da cama.",
+        "Olá, Mel. Há três chávenas na prateleira. O teu chá está na caixa azul sobre a mesa. A porta pequena junto ao frigorífico vai para o jardim."
       ],
       "title": "Ein Zimmer für Jo",
       "question": "Wie viele Lampen gibt es? Wo kann Jo den Schlüssel finden?",
@@ -6483,8 +6483,8 @@
         "At our food cart, you can get soup or a roll. The soup comes with bread. Tea is free with a roll. We have no lemonade today."
       ],
       "target": [
-        "No balcão, peço um sanduíche de queijo e uma maçã. A minha amiga Flo quer um ovo e um sumo. Temos duas bandejas. Os sanduíches estão quentes hoje. Posso ter também um pouco de água, por favor?",
-        "No nosso quiosque, pode ter sopa ou um pão. A sopa vem com pão. O chá é grátis com um pão. Hoje não temos limonada."
+        "Ao balcão, peço uma sandes de queijo e uma maçã. A minha amiga Flo quer um ovo e um sumo. Temos dois tabuleiros. Hoje as sandes estão quentes. Pode dar-me também um pouco de água, por favor?",
+        "Na nossa carrinha de comida, podes comprar sopa ou um pão. A sopa vem com pão. O chá é grátis com um pão. Hoje não temos limonada."
       ],
       "title": "Zwei Teller für das Mittagessen",
       "question": "Wer möchte Saft? Welche Art von Sandwich bestelle ich?",
@@ -6509,8 +6509,8 @@
         "I have five pounds. A loaf of bread costs two pounds and a jar of jam costs three. A bottle of milk costs one pound."
       ],
       "target": [
-        "Tenho três libras. Um saco de arroz custa duas libras. Um pimento vermelho custa cinquenta pences. Dois pimentos custam uma libra. Posso comprar o arroz e dois pimentos. Quanto custa um limão?",
-        "Tenho cinco libras. Uma barra de pão custa duas libras e um frasco de geleia custa três. Uma garrafa de leite custa uma libra."
+        "Tenho três libras. Um saco de arroz custa duas libras. Um pimento vermelho custa cinquenta pence. Dois pimentos custam uma libra. Posso comprar o arroz e dois pimentos. Quanto custa um limão?",
+        "Tenho cinco libras. Um pão custa duas libras e um frasco de geleia custa três. Uma garrafa de leite custa uma libra."
       ],
       "title": "Die letzten drei Pfund",
       "question": "Was kostet eine Paprika? Wie viel Geld bleibt nach dem Reis und den zwei Paprika übrig?",
@@ -6535,8 +6535,8 @@
         "There is a small blue bag at the front desk. It has a star on the side. The two red bags by the door belong to our swimming team."
       ],
       "target": [
-        "É este o seu casaco? É comprido e cinzento. Tem quatro botões pretos. Não, o meu casaco é curto. Tem dois bolsos grandes. Essas luvas são minhas. Posso levá-las?",
-        "Há uma mala azul pequena no balcão da receção. Tem uma estrela no lado. As duas malas vermelhas perto da porta pertencem à nossa equipa de natação."
+        "É este o teu casaco? É comprido e cinzento. Tem quatro botões pretos. Não, o meu casaco é curto. Tem dois bolsos grandes. Essas luvas são minhas. Posso levá-las?",
+        "Há uma mala azul pequena no balcão da receção. Tem uma estrela de lado. As duas malas vermelhas perto da porta pertencem à nossa equipa de natação."
       ],
       "title": "Wem gehört dieser Mantel?",
       "question": "Wie viele Knöpfe hat der graue Mantel? Welche Sachen will die zweite Person mitnehmen?",
@@ -6562,7 +6562,7 @@
       ],
       "target": [
         "Comece na paragem de autocarro. Passe à frente da padaria. Vire à esquerda no portão vermelho. Atravesse a ponte. A piscina está à sua direita. Não entre no parque. Fecha às cinco.",
-        "Da estação, atravesse a praça. Tome a segunda rua à direita. O cinema está ao lado do banco. Não use a porta dos fundos."
+        "Da estação, atravesse a praça. Tome a segunda rua à direita. O cinema está ao lado do banco. Não use a porta das traseiras."
       ],
       "title": "Hinter der Bäckerei abbiegen",
       "question": "Wo biege ich links ab? Auf welcher Seite ist der Pool?",
@@ -6614,7 +6614,7 @@
       ],
       "target": [
         "Está frio lá fora. Está a chover agora. A Mina está a usar um gorro quente e botas. O seu novo guarda-chuva está em casa. Tenho um casaco grande, mas os meus sapatos estão molhados. Estamos a ir para casa.",
-        "O sol está a brilhar. A nossa equipa está à espera junto ao lago. Está a ventar. Duas crianças estão a fazer voar uma pipa. Temos bebidas frias para todos."
+        "O sol está a brilhar. A nossa equipa está à espera junto ao lago. Está a ventar. Duas crianças estão a lançar um papagaio de papel. Temos bebidas frias para todos."
       ],
       "title": "Regen am Markttag",
       "question": "Wo ist Minas Schirm? Wessen Schuhe sind nass?",
@@ -6639,7 +6639,7 @@
         "We have a picnic in the park on Sunday at two. There are six of us. Do you like strawberries? Please bring a spoon for the ice cream."
       ],
       "target": [
-        "É o aniversário da Paz na sexta-feira. Temos uma pequena festa em casa às cinco horas. Vão vir dez pessoas. Há um bolo de limão. Gostas de limão? Também temos bananas. Por favor, traz uma caneca.",
+        "É o aniversário da Paz na sexta-feira. Temos uma pequena festa em casa às cinco horas. Vêm dez pessoas. Há um bolo de limão. Gostas de limão? Também temos bananas. Por favor, traz uma caneca.",
         "Temos um piquenique no parque no domingo às duas horas. Somos seis. Gostas de morangos? Por favor, traz uma colher para o gelado."
       ],
       "title": "Ein Kuchen für zehn",
@@ -6665,7 +6665,7 @@
         "The bus to the beach leaves at nine. The old stop is closed. Wait outside the library at a quarter to nine. I have a blue beach bag."
       ],
       "target": [
-        "O nosso comboio parte às doze horas. Encontra-me junto ao relógio às onze e meia. Espera! O relógio desapareceu. Encontra-me junto ao balcão de bilhetes no caminho dois. Tenho os nossos bilhetes e um mapa.",
+        "O nosso comboio parte às doze horas. Encontra-me junto ao relógio às onze e meia. Espera! O relógio desapareceu. Vamos encontrar-nos junto à bilheteira na plataforma dois. Tenho os nossos bilhetes e um mapa.",
         "O autocarro para a praia parte às nove horas. A paragem antiga está fechada. Espera fora da biblioteca às oito e quarenta e cinco. Tenho uma mala de praia azul."
       ],
       "title": "Treffpunkt Gleis zwei",

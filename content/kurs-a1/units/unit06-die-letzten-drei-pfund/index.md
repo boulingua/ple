@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Preise im Supermarkt“ auf dem Lernblatt an. Falls du
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Tenho três libras. Um saco de arroz custa duas libras. Um pimento vermelho custa cinquenta pences. Dois pimentos custam uma libra. Posso comprar o arroz e dois pimentos. Quanto custa um limão?
+Tenho três libras. Um saco de arroz custa duas libras. Um pimento vermelho custa cinquenta pence. Dois pimentos custam uma libra. Posso comprar o arroz e dois pimentos. Quanto custa um limão?
 {{< /tl >}}
 
 Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Einträge zusammengehören. Schreibe ein Wort aus dem Text neben den Pfeil.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Tenho três libras. Um saco de arroz custa duas libras. Um pimento vermelho custa cinquenta pences. Dois pimentos 〔 … 〕 uma libra. Posso comprar o arroz e dois pimentos. Quanto custa um limão?
+Tenho três libras. Um saco de arroz custa duas libras. Um pimento vermelho custa cinquenta pence. Dois pimentos 〔 … 〕 uma libra. Posso comprar o arroz e dois pimentos. Quanto custa um limão?
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

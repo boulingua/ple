@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Pullover am Bügel“ auf dem Lernblatt an. Falls du o
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-É este o seu casaco? É comprido e cinzento. Tem quatro botões pretos. Não, o meu casaco é curto. Tem dois bolsos grandes. Essas luvas são minhas. Posso levá-las?
+É este o teu casaco? É comprido e cinzento. Tem quatro botões pretos. Não, o meu casaco é curto. Tem dois bolsos grandes. Essas luvas são minhas. Posso levá-las?
 {{< /tl >}}
 
 Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz und finde anhand der Nachbarzeichen heraus, welche Angabe fehlt.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-É este o seu casaco? É comprido e cinzento. Tem quatro botões pretos. Não, o meu casaco é curto. Tem dois bolsos grandes. Essas luvas são minhas. Posso 〔 … 〕?
+É este o teu casaco? É comprido e cinzento. Tem quatro botões pretos. Não, o meu casaco é curto. Tem dois bolsos grandes. Essas luvas são minhas. Posso 〔 … 〕?
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

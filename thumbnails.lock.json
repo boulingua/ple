@@ -1,13 +1,13 @@
 {
   "static/downloads/a1/unit01_das-gruene-abzeichen_exam-teacher.pdf": {
-    "pdf_sha256": "bfee2873f456e0457235aac8274a5ed17ef404d608e161736e0c5e57ca181f8e",
-    "png_sha256": "7a854d96ba8d7ca448ac685b7797aeda539a9a1dcb70fc89a9c5ae16cf32bf65",
+    "pdf_sha256": "241287d4b05f3a53676d07e90f2f91b582400408fbba9e513329df7c23e37cdf",
+    "png_sha256": "9b559ed19cd672ea15621042253a5003b036bb998fa3e91d84f536fa96974e52",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit01_das-gruene-abzeichen_exam.pdf": {
-    "pdf_sha256": "f71bb1f0b409525e12dcc9f5a03afd505f2fd662bfe698f3e0e693b4e24c4fa8",
-    "png_sha256": "c1cba4010f8156977e23fac0d7d57bde4c593e531e0bb4365b1c940dd91e7ab7",
+    "pdf_sha256": "0b24699b56656ddbd4414af38cbf4ac6ebea4c1f9c47ea175956d55e55719173",
+    "png_sha256": "cd775838fd314f309c2fa889aff786937f17b00fae0855c417963ebc79305cd6",
     "standard": "1000px",
     "width": 1000
   },
@@ -108,14 +108,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit03_ein-zimmer-fuer-jo_exam-teacher.pdf": {
-    "pdf_sha256": "e9be22a9cdb32ee92719b34446e3a2acc1f4d92e3fef52f6e8c9ff4f6889229b",
-    "png_sha256": "841b6aed8632a0d42a04292fe0d6283a94acc5b2abd4904bde8a49586ab054b3",
+    "pdf_sha256": "fb1224b7ee3b8bdcb40bc63e819823d1405c13425efb676f02f5b3eb4d7aa916",
+    "png_sha256": "f8bb4ca41a2af48826327e8b94ce46527b6e8600cf094eb74b146c85e64210aa",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit03_ein-zimmer-fuer-jo_exam.pdf": {
-    "pdf_sha256": "25c9d82120dbfef3849e06ff4312f6b848b9acf632880de8b2b7d9135276c01b",
-    "png_sha256": "55bdfff421146a3befb89657ffb7d0a75d3b289ebad89ae8aeb9ffe79ecb4acc",
+    "pdf_sha256": "796d622a1f5448a069a541795c77a3f3d02f58bb69b17c0f079b40a2259d4831",
+    "png_sha256": "b39c5aa7fa2d4f55699e7b10f159dff3e74468f82d3ac2ad1a247518428d9cfa",
     "standard": "1000px",
     "width": 1000
   },
@@ -228,14 +228,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit05_zwei-teller-fuer-das-mittagessen_exam-teacher.pdf": {
-    "pdf_sha256": "761e1abc40cfcbb5d15d4a2749abd06b80ee8828c8a88df44dee89c9b16d6758",
-    "png_sha256": "f251e8831222a71d7d0f3fd6deb4591af3a7ca8b550c641bc93b2787a06fa486",
+    "pdf_sha256": "3d5afe3dccd57d19683ef2de4feab5e0dfe33d642f709790ab9cba554e291466",
+    "png_sha256": "56cdf7614c85720dca3b51ffac8daf4cb8b305d73b6b703b5752f1cc344a5c46",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit05_zwei-teller-fuer-das-mittagessen_exam.pdf": {
-    "pdf_sha256": "34238fa3370986fdf3e534da9dee5139bcfad6eb8bcce1d1753b77dbc7e40d04",
-    "png_sha256": "794e728fc7727dc94791f8c005e9007cc8f4121d63a47a9cf493434ea797c30e",
+    "pdf_sha256": "3220accf8dc7d4bd1964d054186c57afa5794ae9eaca7da75d60af33ab7f9cb7",
+    "png_sha256": "a21c7c784bbd0a4ba5b8d714bb24a6dc4b90136bdfd4cefee707272af460ecb8",
     "standard": "1000px",
     "width": 1000
   },
@@ -252,14 +252,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit06_die-letzten-drei-pfund_exam-teacher.pdf": {
-    "pdf_sha256": "9d32e846da99aef54287b835bd368d3f82827256cf4a86de9a3bad5b1240062c",
-    "png_sha256": "6f64942fb7c2badbcb95ff36eff48844ba9ce20b025f5c3e23b58387b4ccd237",
+    "pdf_sha256": "31bc64e2845b403ac88f420fcd6ac93d838d8dcec554e77acf195ad603ea5d01",
+    "png_sha256": "fc1ac3117b1b8b8e2a71fcc233d3bcd1b72d566971e919ba34542b475078d692",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit06_die-letzten-drei-pfund_exam.pdf": {
-    "pdf_sha256": "0063b903149015c5d1df3def6d5bb6be4052dfc42c208a7f8ba4bff40e65bf96",
-    "png_sha256": "b1088aee889d734058d859889b1ae974b3f3f67c0b1315608329aea814ff62a2",
+    "pdf_sha256": "36caf0bbe87ff5d760518dd0a382f0aa30638dda9ef65457929ab46d03e9f348",
+    "png_sha256": "b05935573c2ebb58d379817693f288015707b9c984abea3c1fd03fd81120eb1f",
     "standard": "1000px",
     "width": 1000
   },
@@ -324,14 +324,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit07_wem-gehoert-dieser-mantel_exam-teacher.pdf": {
-    "pdf_sha256": "532a0f7ee5798c1b5a4541f9d906dedd067335a62795b9877f2d916d280d8274",
-    "png_sha256": "66938b73a429512f463e697176092677131677a1bf7e57ceb6e82e006f500dea",
+    "pdf_sha256": "795ce6824d43ebc0bc72f2361555e99810b1e31d791023e8eadf43577dbf53eb",
+    "png_sha256": "c6c12ee7fc935406786805aa858d90f5b72a9a29aba7038d9e1afbfb7b52834d",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit07_wem-gehoert-dieser-mantel_exam.pdf": {
-    "pdf_sha256": "b1108c6b743f2ea8ee1241a049c1d5ab2c235df037882daaccf6cb1074b09222",
-    "png_sha256": "a3ee0ca2ee4a909a47763b9fbc4f3e9b69b019a396b5c2527b242aeba1f2fa75",
+    "pdf_sha256": "f967028a89f0db7389a475bf14fae90b7020dfa7a4dff7164b8eb781f72ed1b0",
+    "png_sha256": "042e53ddf08d1497778a700f580091ca1121f2161b771475715b8a3447cdbeb4",
     "standard": "1000px",
     "width": 1000
   },
@@ -360,14 +360,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit08_hinter-der-baeckerei-abbiegen_exam-teacher.pdf": {
-    "pdf_sha256": "15b99095c1c49f86dac45ea3a650b0337ec505fe654e2e4fbec66d0a2d417942",
-    "png_sha256": "c0239e6b6192462e06689d71658f8f731fd6dd475a4c86a0576616cf30619168",
+    "pdf_sha256": "7028dab13678f8c977f766669c0b273847dcdee3252b4e678e0b325995767e17",
+    "png_sha256": "78840c0bf40169be9a67718d5b0070519585bf72c8ecdddcb2414bfb49d69309",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit08_hinter-der-baeckerei-abbiegen_exam.pdf": {
-    "pdf_sha256": "a445b5597258dfcd0122ec6a935c23a03be5b66003963e0c8a12109352018d68",
-    "png_sha256": "17267173e210e6f796575a1fc7fa4de7b411351ca55e3ed4b567cc9ec4db69d9",
+    "pdf_sha256": "ef016e18de3bcbbf981f567a1d8461d6a83e58cac56874ae2e3d08b61684decf",
+    "png_sha256": "265e61c2ff0a30a65cbeacd7864f820b91cfe0f672e43dc5712e91110a464cf3",
     "standard": "1000px",
     "width": 1000
   },
@@ -468,14 +468,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit10_regen-am-markttag_exam-teacher.pdf": {
-    "pdf_sha256": "86f766b793c64712f03316e5c8db2ef28692dcf239858d1e3c8a30825781f72e",
-    "png_sha256": "e44ca2f885e5b352f4a6488c5e77fba65c1bf832ef2b8d4a29fbd44fe2fb2cc3",
+    "pdf_sha256": "410ae00daed2d5204a78f004f322d6c0e29ef12f6d997d7240ddb5c58a56ad8c",
+    "png_sha256": "81c968acb56f8c04fbc10dad179e0fdf280d161c3310529ca2758724886898e2",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit10_regen-am-markttag_exam.pdf": {
-    "pdf_sha256": "0278add348d085de35049d20e14597dd409675eae80e606108fa7ea3aad18fb6",
-    "png_sha256": "e164a7a4e766d99a3863544a696cc9b7b7f0b4175261517018ce9d13c3539282",
+    "pdf_sha256": "93a533e0c781573e9449bd9c7445844d4373c61bbae546a790da93654e2489e4",
+    "png_sha256": "e4d0142d33c395c9f8d631ebd2d1483364a8e17f83f6116050f1e63c74c75ba5",
     "standard": "1000px",
     "width": 1000
   },
@@ -2892,7 +2892,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit03-ein-zimmer-fuer-jo.pdf": {
-    "pdf_sha256": "38f0c53781bf589625d243995e77675956d432a48be667b5485f730c6244915a",
+    "pdf_sha256": "27af7487c3eecfd948dc3b9b31f650e45b9e44b616d33195b088e0ac6ecffc08",
     "png_sha256": "7c7e1ba68f04e4520e807e61f6eb03ac36a8e1e7a24e9d3383d4a6bccf8ecfb6",
     "standard": "1000px",
     "width": 1000
@@ -2904,19 +2904,19 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit05-zwei-teller-fuer-das-mittagessen.pdf": {
-    "pdf_sha256": "45d987d3968b15af1cbc10add652332db0e78bed4b4cdf7d5e27c401e5387605",
+    "pdf_sha256": "74702afcf3a7a14c69b06aa08162a0b98f744617fe61f7949c5db1879f5098d5",
     "png_sha256": "ce6eef6089b5ca17ca376f46bb9063e2d15fa48d84bac2d82f40e8d06085f14c",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit06-die-letzten-drei-pfund.pdf": {
-    "pdf_sha256": "1cade7403d984b9c2e077c982cec1b6d5bf65a2b40b39a0bcd47d8ff5f86f06c",
+    "pdf_sha256": "229a4ff57f629cc1be2e02bd01617c0743b9873549ed4b066c9a1a1ee5f5ee1e",
     "png_sha256": "5de6a97c690595053e97e5c227ffcec564294b70f2e1774fb41b110c4e6155c9",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit07-wem-gehoert-dieser-mantel.pdf": {
-    "pdf_sha256": "eb9745c07c3b75074d149a346be6488569130dfaeaa7b7105743d9686ada0628",
+    "pdf_sha256": "aef7beaa003587f3cc1cbfe2d8573b0fac2d0997236efac011ccc2299c8bf43d",
     "png_sha256": "c8994aabc793237edbb030f9210f195d1a9c6ddeef081d1628b573c27c0913ef",
     "standard": "1000px",
     "width": 1000
@@ -2940,13 +2940,13 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit11-ein-kuchen-fuer-zehn.pdf": {
-    "pdf_sha256": "b9ed6f5f79276e0931a080a348291141091f56cdf4e6755f95172a1e580725ee",
+    "pdf_sha256": "dc620e78718aabb5af1586f3d92a6470dcbf2298f31b69c52d1426a7a9beaeaa",
     "png_sha256": "7308adef22bb456088b4542fedcbd2935dd5c6a65a6c9600b10589ded50ce8c2",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit12-treffpunkt-gleis-zwei.pdf": {
-    "pdf_sha256": "9310a5d8478baffa57cfc7eea9f95f74e57c953d3b084280bbf659bc369ec3af",
+    "pdf_sha256": "931f1275cf58043ab7ba0c1bd812ac831626236cc7ed2568b7bd506a86cb9402",
     "png_sha256": "d740b1c83a203429f97078b002d3a7eb164b686eaaa4c9e0fca14b066263d7b0",
     "standard": "1000px",
     "width": 1000
@@ -4344,14 +4344,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit03-ein-zimmer-fuer-jo-teacher.pdf": {
-    "pdf_sha256": "ea915f593c576a6701e5d6c2699346ea2550f91e328fadf25ba7983bd1934c4c",
-    "png_sha256": "0474325c11ce85ec4e2facc88d130bfd6139d5a88b399810ed657d3c538a0163",
+    "pdf_sha256": "84ed2e774cf373aecba85d13b790f20f0f810ddc175d89e23f8f392c3e19ac41",
+    "png_sha256": "a09e68107bc30c983b00becf4e815c55bce1816f1aa19446c01b57ab1311e4df",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit03-ein-zimmer-fuer-jo.pdf": {
-    "pdf_sha256": "bd00ec63a362d16fcd6868dba1a3756568bc1588e6878b4016386557120c42ef",
-    "png_sha256": "95dd5329c820fa86b553ecad550177f2c0690ad9322b8e8fce5f666c957905e9",
+    "pdf_sha256": "0b87b15405f146e3c640dcb91bbf2320f678a1331d412852fdcf8e284fde92dc",
+    "png_sha256": "9f0902e85c1f96645c88a087ca9d71b0a959dff58d93268222231d536bcc0c2b",
     "standard": "1000px",
     "width": 1000
   },
@@ -4368,38 +4368,38 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit05-zwei-teller-fuer-das-mittagessen-teacher.pdf": {
-    "pdf_sha256": "9f66e00fdca1d45cf96de809b19fe4285fc62c825dc560cb56da42ed357470fa",
-    "png_sha256": "6e0411237b1d119c00467169466ccec0fe61faa9397ff288d5e4c2a2a8de5097",
+    "pdf_sha256": "e814fb1ca6a82ce969640f59e57b24b29e812067a8b1f251c394785eb99337ff",
+    "png_sha256": "8686020032970926cc8770f4408291e590353dac024a0c9a203fbfc17c0032a7",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit05-zwei-teller-fuer-das-mittagessen.pdf": {
-    "pdf_sha256": "97060beda6b251ee87155660e0b331bbce195d44b288f73a6332d35237f534b2",
-    "png_sha256": "3233fc6a7b779b2390b258ca3658b63acbf8e17e8ab8bf946f3d239e51be7591",
+    "pdf_sha256": "003c4df697fe3ab3193e3e10a45633a9926de921442bfc4220fd8620704b8f18",
+    "png_sha256": "fd91c5cb4e153ecfda9a47883995066ca495c6244ff88288848284779c23d4cc",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit06-die-letzten-drei-pfund-teacher.pdf": {
-    "pdf_sha256": "cfad2903a464ded85ca103a01013e755afea1bcb4feec858c61980a4db67bf0c",
-    "png_sha256": "1b5e5cae36da2e368f3318b060f90740ad9c576f523fbffbbf10f189e380c44a",
+    "pdf_sha256": "d8ab0cd5d244bdc08aa26c5a017bcae37ad8f218bafb25564f18cb1012063266",
+    "png_sha256": "6639243cdfc6fefd84c57d837ef092b369bafacc3d5a8834c71615778648b76b",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit06-die-letzten-drei-pfund.pdf": {
-    "pdf_sha256": "7d73dcee95a64455721cf8883c6ca2fc39b6612d6369f5845112ed19c38a6b36",
-    "png_sha256": "8284ce927cb1b479112923b474b28edee68322b1eed5ce4a2fb36ae7c98dd9c9",
+    "pdf_sha256": "5aaeaea45b3a606e3ebbedc1c288218e1cace50686b4124288f038499e4bc0a2",
+    "png_sha256": "3174c4e263b5cf4fb429e44aa1ec4b6dcc9db1280f927aae32d8c28446282639",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit07-wem-gehoert-dieser-mantel-teacher.pdf": {
-    "pdf_sha256": "006004521628553c8cedb5741a3449f68792b244df1f80a6577bbe2a7ae922ef",
-    "png_sha256": "ba8f626309d15924bfc3cd3fa4b09aa0d819904d429adb1cc3fbb143fa64e17e",
+    "pdf_sha256": "90004b23cc1795126e3a8b1e902eaffd573d73d3f496236b8096d6382f0d8807",
+    "png_sha256": "2f8289227c84d4078d5d7c4740d36ff36794ed0e815d14cd02a0d5bc28ad5791",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit07-wem-gehoert-dieser-mantel.pdf": {
-    "pdf_sha256": "f28738dd6577165406b1d534d5f36f962272ab596e2544dbaaa8a88c1d507513",
-    "png_sha256": "63bf593febe05e2dd6d9e2e9e9462043fa9f76e7f9344c9a4f020de08cf69b5f",
+    "pdf_sha256": "76a86dfc908fdc467605649755299db532331199499a6729d17030143c0b65e0",
+    "png_sha256": "348b75fa331eb3de85298e1759487d48ca029b21e3de57193a611fdb41293c0e",
     "standard": "1000px",
     "width": 1000
   },
@@ -4440,26 +4440,26 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit11-ein-kuchen-fuer-zehn-teacher.pdf": {
-    "pdf_sha256": "b96cf5481d629ccd968fd8475044a869c53bec18e3360bbd99ce4ea7ba3d89ad",
-    "png_sha256": "dd7b9cac50b345be31702e10fd5786d3ad18ccaecb2ae3137e0e5d735452d36e",
+    "pdf_sha256": "3a6e08d0200102c44110b5d06595c95d0c7fcbbcba10ce11dc6468b240fb1299",
+    "png_sha256": "b12e4a953c51ddf735e90fe372ea9ee639943a23ea4255cd5d62d196cbb2b6ce",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit11-ein-kuchen-fuer-zehn.pdf": {
-    "pdf_sha256": "1ead128fb675b390606af028a01fe4aa2305e2e5abd6978f5a3b92456cd3b82e",
-    "png_sha256": "f57ee4351163242e0a0feba9e851385bd5e9e2fc6cbf2ee96fee86840081ceeb",
+    "pdf_sha256": "871e04301a4d2c65168d3e3f0a86364cebed25101c3075a6f8cb4d68ed299d24",
+    "png_sha256": "baba420d76f07b604c520e874f6369cd361bd93f9aa10a159aebbd042950e52b",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit12-treffpunkt-gleis-zwei-teacher.pdf": {
-    "pdf_sha256": "e1a07b12fff30148d22dfda412d55b7da0ad2b0bd7aa18a82ec075402e3933ce",
-    "png_sha256": "1c7340edf0e265b05915c8bbcbbdcfed90d0048e6595dce4084e12c88c2b695f",
+    "pdf_sha256": "b0be66c3de9ab5a37d48c0777b5d6e64a46a803bc2933e2a642d3fca21b31453",
+    "png_sha256": "55cdd49adf1ce3113b0b17bcf96bc8c9bf3347f9d9546ae3b8e39133cca65049",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit12-treffpunkt-gleis-zwei.pdf": {
-    "pdf_sha256": "7f9dcd04b763e9fe283b89073ae71a42e1a3d3f08f4b60d598ec8f05d54e031f",
-    "png_sha256": "7de38133ac99bd9d0077bff8cdd7490d5535d33e40e17620eeeb18b0f9a0c809",
+    "pdf_sha256": "817d75df591d2bc6102b64ad9bf8f9be2f5ff4b9f12f5aeb175fef7f9dac6498",
+    "png_sha256": "aa996996fe262709ea189ee18677e164c851480d173abd1c8887fee673a8cdb7",
     "standard": "1000px",
     "width": 1000
   },
